@@ -617,3 +617,29 @@ h3 .btn-group {
   color: black;
   border: 2px solid #f44336;
 }
+
+/* For mobile */
+@media screen and (max-width: 768px) {
+  #bannerimagehome {
+    height: auto;
+    min-height: 80vh;
+    padding: 40px 0;
+  }
+
+  #rectanglehome {
+    width: 90%;
+    padding: 25px 15px;
+    font-size: 16px;
+  }
+
+  #rectanglehome .maintext {
+    font-size: 26px;
+    margin: 12px 0;
+  }
+
+  #rectanglehome .blue-text,
+  #rectanglehome .subtext {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
